@@ -24,7 +24,7 @@ defmodule SyncTest.MixProject do
       {:phoenix_pubsub, "~> 2.1"},
       {:plug_cowboy, "~> 2.7"},
       {:jason, "~> 1.4"},
-      {:yex, path: ".."}
+      {:yex, git: "https://github.com/point/yex.git", branch: "main"}
     ]
   end
 end
